@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "44796335-9e86-4257-9665-a3aa8010f199",
+  "appDisplayName": "EQI_01",
+  "region": "prod",
+  "environmentId": "fb3b063a-7e76-e233-867a-620b4b2d4106",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
