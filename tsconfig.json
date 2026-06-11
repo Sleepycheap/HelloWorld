@@ -16,5 +16,6 @@
     "noUnusedLocals": false,
     "strictNullChecks": false,
     "verbatimModuleSyntax": false
-  }
+  },
+  "moduleResolution": "bundler"
 }
